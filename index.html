@@ -14,7 +14,7 @@ body{margin:0;min-height:100vh;padding:28px 16px;display:flex;align-items:center
 .topline{height:5px;background:linear-gradient(90deg,#ff7b72,#d7192c,#9d0717)}
 .content{padding:26px 24px 22px;text-align:center}
 .app-logo{width:92px;height:92px;object-fit:cover;border-radius:25px;display:block;margin:0 auto 15px;box-shadow:0 8px 22px #d9233230;border:4px solid #fff}
-.pill{display:inline-flex;align-items:center;gap:7px;padding:7px 13px;border-radius:30px;background:#fff0f1;border:1px solid #f4c4c9;color:#c82332;font-size:10px;font-weight:900;letter-spacing:1.3px;text-transform:uppercase}
+.pill{display:inline-flex;align-items:center;gap:7px;padding:7px 13px;border-radius:30px;background:#fff0f1;border:1px solid #f4c4c9;color:#c82332;font-size:10px;font-weight:900;letter-spacing:1.3px;text-transform:uppercase;animation:badgeBlink 3.2s ease-in-out infinite}\n.live-status{display:inline-flex;align-items:center;gap:5px;margin-left:5px;padding-left:9px;border-left:1px solid #edc5c9;color:#16804c;font-size:9px;font-weight:900;letter-spacing:1px}\n.live-dot{width:7px;height:7px;border-radius:50%;background:#20b45a;box-shadow:0 0 0 3px #20b45a22;animation:livePulse 1.8s ease-in-out infinite}\n@keyframes badgeBlink{0%,100%{opacity:1}50%{opacity:.58}}\n@keyframes livePulse{0%,100%{opacity:1;box-shadow:0 0 0 3px #20b45a22}50%{opacity:.55;box-shadow:0 0 0 5px #20b45a12}}
 h1{font-size:clamp(23px,6vw,29px);line-height:1.15;letter-spacing:-.8px;margin:15px 0 7px;font-weight:900}
 h1 span{color:#ce2635}
 .subtitle{font-size:13px;line-height:1.55;color:#85878d;margin:0 auto 19px;max-width:320px}
@@ -31,7 +31,7 @@ h1 span{color:#ce2635}
 .download:disabled{opacity:.92;cursor:wait;animation:none}
 @keyframes downloadPulse{0%,100%{box-shadow:0 8px 18px #d9233240,0 0 0 0 #d9233225}50%{box-shadow:0 10px 24px #d9233260,0 0 0 7px #d9233200}}
 @keyframes downloadShine{0%,35%{left:-120%}75%,100%{left:150%}}
-@media(prefers-reduced-motion:reduce){.download,.download::before{animation:none}}
+@media(prefers-reduced-motion:reduce){.download,.download::before,.pill,.live-dot{animation:none}}
 .version-card{display:flex;justify-content:space-between;gap:10px;margin:0 0 12px;padding:9px 11px;border:1px solid #eee0e1;border-radius:12px;background:#fffdfd;font-size:10px;color:#777b82}
 .version-card strong{color:#292a2e;font-size:11px}
 .faq{margin:13px 0 0;text-align:left}
@@ -76,7 +76,7 @@ src="https://www.facebook.com/tr?id=4648831778713431&ev=PageView&noscript=1"
   <div class="topline"></div>
   <div class="content">
    <img class="app-logo" src="./blaze-app-icon.png" alt="Blaze Server Panel app icon">
-   <div class="pill">✦ &nbsp; OFFICIAL ANDROID APP</div>
+   <div class="pill">✦ &nbsp; OFFICIAL ANDROID APP <span class="live-status"><span class="live-dot"></span> LIVE</span></div>
    <h1>Blaze Server Panel <span>APK</span></h1>
    <p class="subtitle">Your Blaze experience, ready for Android. Download the app directly to your device.</p>
    <div class="filebox">
