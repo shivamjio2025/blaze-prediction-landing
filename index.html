@@ -91,11 +91,11 @@ function startApkDownload(event, button) {
   if (typeof fbq === "function") fbq("trackCustom", "ApkDownload");
 
   let count = 3;
-  button.textContent = "Starting in " + count + "...";
+  button.textContent = (button.dataset.hasDownloaded === "true" ? "Re-downloading in " : "Starting in ") + count + "...";
   const countdown = window.setInterval(function () {
     count -= 1;
     if (count > 0) {
-      button.textContent = "Starting in " + count + "...";
+      button.textContent = (button.dataset.hasDownloaded === "true" ? "Re-downloading in " : "Starting in ") + count + "...";
       return;
     }
     window.clearInterval(countdown);
@@ -107,7 +107,8 @@ function startApkDownload(event, button) {
       document.body.appendChild(downloadLink);
       downloadLink.click();
       downloadLink.remove();
-      button.textContent = "✓ Download Started";
+      button.dataset.hasDownloaded = "true";
+      button.textContent = "↻ RE-DOWNLOAD APK";
       button.removeAttribute("aria-disabled");
       button.dataset.downloading = "false";
     }, 450);
