@@ -32,7 +32,7 @@ h1 span{color:#ce2635}
 @keyframes downloadPulse{0%,100%{box-shadow:0 8px 18px #d9233240,0 0 0 0 #d9233225}50%{box-shadow:0 10px 24px #d9233260,0 0 0 7px #d9233200}}
 @keyframes downloadShine{0%,35%{left:-120%}75%,100%{left:150%}}
 @media(prefers-reduced-motion:reduce){.download,.download::before{animation:none}}
-.install-guide{margin:12px 0 2px;padding:10px 11px;text-align:left;background:#fff8f8;border:1px solid #f2d7da;border-radius:12px}
+.version-card{display:flex;justify-content:space-between;gap:10px;margin:0 0 12px;padding:9px 11px;border:1px solid #eee0e1;border-radius:12px;background:#fffdfd;font-size:10px;color:#777b82}\n.version-card strong{color:#292a2e;font-size:11px}\n.faq{margin:13px 0 0;text-align:left}\n.faq h2{margin:0 0 7px;color:#bd1e2d;font-size:12px}\n.faq details{padding:9px 10px;border:1px solid #f0e1e2;border-radius:10px;margin-top:6px;background:#fffdfd}\n.faq summary{cursor:pointer;color:#383a40;font-size:10.5px;font-weight:800}\n.faq details p{margin:6px 0 0;color:#70747b;font-size:10px;line-height:1.5}\n.support-btn{margin-top:12px;min-height:42px;color:#fff;background:#229ed9;border-radius:12px;font-size:12px}\n.install-guide{margin:12px 0 2px;padding:10px 11px;text-align:left;background:#fff8f8;border:1px solid #f2d7da;border-radius:12px}
 .install-guide h2{margin:0 0 5px;color:#bd1e2d;font-size:11px;font-weight:900}
 .install-guide p{margin:0;color:#686b72;font-size:10.5px;line-height:1.45}
 .trust{font-size:10px;color:#858990;margin:12px 0 0}
@@ -78,12 +78,12 @@ src="https://www.facebook.com/tr?id=4648831778713431&ev=PageView&noscript=1"
      <div class="filemeta"><span class="tag">APK</span><span>9.6 MB</span><span>·</span><span>Android</span><span>·</span><span class="safe">Direct download</span></div>
     </div>
    </div>
-   <a class="btn download" id="apkDownloadButton" href="./Blaze-Server-Panel.apk" download onclick="startApkDownload(event, this)" aria-live="polite">⇩ &nbsp; DOWNLOAD NOW</a>
+   <div class="version-card"><span>App Version: <strong>3.5.1</strong></span><span>File Size: <strong>9.6 MB</strong></span></div>\n   <a class="btn download" id="apkDownloadButton" href="./Blaze-Server-Panel.apk" download onclick="startApkDownload(event, this)" aria-live="polite">⇩ &nbsp; DOWNLOAD NOW</a>
    <section class="install-guide" aria-label="Installation instructions">
     <h2>📲 Installation Instructions</h2>
     <p>ऐप डाउनलोड होने के बाद APK फाइल इंस्टॉल करें। अगर अनुमति मांगी जाए, तो Settings में जाकर Allow करें। अब Install पर क्लिक करें और आपका ऐप इंस्टॉल हो जाएगा। इंस्टॉल करें और एन्जॉय करें!</p>
    </section>
-   <p class="trust"><span>●</span> Download the APK from this page</p>
+   <section class="faq" aria-label="Frequently asked questions">\n    <h2>❓ Frequently Asked Questions</h2>\n    <details><summary>APK install kaise karein?</summary><p>Download ke baad APK file open karein, phir Install par tap karein.</p></details>\n    <details><summary>Permission maange to kya karein?</summary><p>Agar Android permission maange, Settings mein jaakar is source se install karne ki permission Allow karein, phir wapas aakar Install karein.</p></details>\n    <details><summary>Download start nahi ho raha?</summary><p>Internet connection check karein aur Download button dobara tap karein. Zarurat pade to Re-Download APK use karein.</p></details>\n   </section>\n   <a class="btn support-btn" href="https://t.me/+WPmgVbVMGVM3MjU1" target="_blank" rel="noopener noreferrer">✈ &nbsp; CONTACT SUPPORT ON TELEGRAM</a>\n   <p class="trust"><span>●</span> Download the APK from this page</p>
   </div>
   <div class="footer"><span>◈ &nbsp; BLAZE APP</span><span>│</span><span>▣ &nbsp; ANDROID</span><span>│</span><span>✓ &nbsp; DIRECT APK</span></div>
  </section>
