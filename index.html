@@ -8,9 +8,9 @@
 :root{--red:#d92332;--deep:#a90f20;--ink:#171719;--muted:#777b82}
 *{box-sizing:border-box}
 html{min-height:100%;background:#310c12}
-body{margin:0;min-height:100vh;padding:28px 16px;display:flex;align-items:center;justify-content:center;font-family:Inter,ui-sans-serif,system-ui,-apple-system,"Segoe UI",Roboto,Arial,sans-serif;color:var(--ink);background:radial-gradient(ellipse at 18% 12%,#a51b2b 0,transparent 42%),radial-gradient(ellipse at 90% 85%,#162b45 0,transparent 45%),linear-gradient(135deg,#390b12,#171d2b)}
+body{margin:0;min-height:100vh;padding:28px 16px;display:flex;align-items:center;justify-content:center;font-family:Inter,ui-sans-serif,system-ui,-apple-system,"Segoe UI",Roboto,Arial,sans-serif;color:var(--ink);background:radial-gradient(ellipse at 50% 42%,#8f1424 0,transparent 27%),radial-gradient(ellipse at 12% 8%,#68101c 0,transparent 38%),radial-gradient(ellipse at 92% 88%,#4b0b17 0,transparent 38%),linear-gradient(145deg,#09090c 0%,#19080d 48%,#08090d 100%);background-attachment:fixed}
 .page{width:min(100%,440px)}
-.card{overflow:hidden;background:#fff;border-radius:27px;box-shadow:0 24px 80px #09060a66;border:1px solid #ffffff70}
+.card{overflow:hidden;background:#fff;border-radius:27px;box-shadow:0 28px 90px #000b,0 0 55px #d51d342b,0 0 110px #a30e1d20;border:1px solid #ffffff85}
 .topline{height:5px;background:linear-gradient(90deg,#ff7b72,#d7192c,#9d0717)}
 .content{position:relative;padding:26px 24px 22px;text-align:center}
 .app-logo{width:92px;height:92px;object-fit:cover;border-radius:25px;display:block;margin:0 auto 15px;box-shadow:0 8px 22px #d9233230;border:4px solid #fff}
@@ -38,16 +38,22 @@ h1 span{color:#ce2635}
 @media(prefers-reduced-motion:reduce){.download,.download::before{animation:none}}
 .version-card{display:flex;justify-content:space-between;gap:10px;margin:0 0 12px;padding:9px 11px;border:1px solid #eee0e1;border-radius:12px;background:#fffdfd;font-size:10px;color:#777b82}
 .version-card strong{color:#292a2e;font-size:11px}
-.faq{margin:13px 0 0;text-align:left}
-.faq h2{margin:0 0 7px;color:#bd1e2d;font-size:12px}
-.faq details{padding:9px 10px;border:1px solid #f0e1e2;border-radius:10px;margin-top:6px;background:#fffdfd}
-.faq summary{cursor:pointer;color:#383a40;font-size:10.5px;font-weight:800}
-.faq details p{margin:6px 0 0;color:#70747b;font-size:10px;line-height:1.5}
-.support-btn{margin-top:12px;min-height:42px;color:#fff;background:#229ed9;border-radius:12px;font-size:12px}
+.faq{margin:18px 0 0;text-align:left;padding:14px;border:1px solid #f1dfe1;border-radius:17px;background:linear-gradient(145deg,#fffafa,#fff5f6);box-shadow:0 7px 20px #8d17200b}
+.faq h2{display:flex;align-items:center;gap:8px;margin:0 0 11px;color:#a91627;font-size:13px;letter-spacing:-.15px}
+.faq details{position:relative;padding:12px 13px;border:1px solid #f0e3e4;border-radius:12px;margin-top:8px;background:#fff;box-shadow:0 3px 10px #63101a08;transition:border-color .2s,box-shadow .2s}
+.faq details[open]{border-color:#e8b9bf;box-shadow:0 5px 15px #a9162710}
+.faq summary{display:flex;align-items:center;gap:9px;cursor:pointer;list-style:none;color:#303138;font-size:11px;font-weight:800;line-height:1.4}
+.faq summary::-webkit-details-marker{display:none}
+.faq summary::before{content:"?";display:grid;place-items:center;flex:0 0 22px;width:22px;height:22px;border-radius:8px;background:#fff0f1;color:#bd1e2d;font-size:12px;font-weight:900}
+.faq summary::after{content:"＋";margin-left:auto;color:#bd1e2d;font-size:15px;font-weight:700}
+.faq details[open] summary::after{content:"−"}
+.faq details p{margin:9px 0 0 31px;padding-top:8px;border-top:1px solid #f4e9ea;color:#6d7077;font-size:10.5px;line-height:1.6}
+.support-btn{margin-top:15px;min-height:46px;color:#fff;background:linear-gradient(105deg,#1596d0,#087db9);border-radius:13px;font-size:12px;box-shadow:0 7px 17px #168fc12b;transition:transform .2s,box-shadow .2s}
+.support-btn:hover{transform:translateY(-1px);box-shadow:0 10px 22px #168fc13d}
 .install-guide{margin:12px 0 2px;padding:10px 11px;text-align:left;background:#fff8f8;border:1px solid #f2d7da;border-radius:12px}
 .install-guide h2{margin:0 0 5px;color:#bd1e2d;font-size:11px;font-weight:900}
 .install-guide p{margin:0;color:#686b72;font-size:10.5px;line-height:1.45}
-.trust{font-size:10px;color:#858990;margin:12px 0 0}
+.trust{font-size:10px;color:#858990;margin:15px 0 0}
 .trust span{color:#c52a37}
 .footer{border-top:1px solid #f0dadd;background:#fff8f8;padding:13px 12px;display:flex;justify-content:center;gap:17px;flex-wrap:wrap;color:#9b777a;font-size:9px;font-weight:800;letter-spacing:.5px}
 .footer span{display:inline-flex;align-items:center;gap:5px}
